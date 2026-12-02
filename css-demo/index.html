@@ -1,12 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSS Demo | Kyler Simmons</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="course-strip"><strong>Kyler Simmons</strong><span>CSS Demo</span><a href="../index.html#assignments">Course homepage</a></div>
-<main>
-<article class="html-article">
-<header><p class="eyebrow">CSS Fundamentals</p><h1>CSS Demo: Selectors and the Box Model</h1><p>This page demonstrates an external CSS stylesheet, typography, spacing, a responsive layout and semantic HTML.</p></header>
-<section><h2>Type and Class Selectors</h2><p>The external stylesheet styles heading and paragraph elements by their element name. It also uses the <code>.html-article</code>, <code>.course-card</code>, and <code>.tag</code> classes to style specific components.</p>
-<div class="course-grid"><div class="course-card"><span class="tag">HTML</span><h3>Structure</h3><p>Elements organize meaningful content.</p></div><div class="course-card"><span class="tag">CSS</span><h3>Presentation</h3><p>Selectors describe how elements look.</p></div></div></section>
-<section id="box-model"><h2>Box Model</h2><p>The cards above have borders and padding inside their boxes, plus gaps between them. They demonstrate how layout spacing works.</p></section>
-<section><h2>ID Selectors</h2><p>This section's ID is <code>box-model</code> and can be linked directly from the URL.</p></section>
-</article></main></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A CSS demo showing basic HTML structure and page styling.">
+  <meta name="author" content="Kyler Simmons">
+  <title>IFSC 11003 - CSS Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="primary">
+    <h1><a href="index.html">Building the Modern Web</a></h1>
+    <p class="subtitle">HTML5, CSS, JavaScript Fundamentals</p>
+    <nav class="primary" aria-label="Primary">
+      <ul>
+        <li><a href="#content">Introduction</a></li>
+        <li><a href="#blog">Articles</a></li>
+        <li><a href="#practice">Practice</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="content" class="container">
+      <h2>Introduction to Web Design</h2>
+      <p>Web pages are built with HTML and styled with CSS. HTML gives a page its structure, and CSS controls the colors, fonts, spacing, and layout.</p>
+      <p>This demo uses a separate stylesheet to practice the selectors and design techniques covered in class.</p>
+    </section>
+
+    <section id="blog" class="container">
+      <h2>Building a Web Page</h2>
+      <div class="posts">
+        <article class="post">
+          <h3>HTML Structure</h3>
+          <p>HTML organizes headings, paragraphs, links, images, and other content on the page.</p>
+          <p><a href="#practice">See HTML examples</a></p>
+        </article>
+        <article class="post">
+          <h3>CSS Styling</h3>
+          <p>CSS selectors let me change the appearance of elements without changing the HTML content.</p>
+          <p><a href="#content">Back to the introduction</a></p>
+        </article>
+        <article class="post">
+          <h3>Page Layout</h3>
+          <p>Margins, padding, borders, and flexible layouts help keep a page organized on different screens.</p>
+          <p><a href="#practice">See the box model</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="practice" class="container">
+      <h2>Properly Marking Up an HTML Document</h2>
+      <p>This is an example paragraph with <strong>strong text</strong>, <em>emphasized text</em>, and a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">link to an HTML reference</a>.</p>
+
+      <h3>Lists</h3>
+      <p>A numbered list shows steps in order:</p>
+      <ol>
+        <li>Write the HTML.</li>
+        <li>Create the CSS file.</li>
+        <li>Connect the stylesheet in the page's head.</li>
+      </ol>
+      <p>An unordered list can show tools used in class:</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>GitHub</li>
+      </ul>
+
+      <h3 id="box-model">Box Model</h3>
+      <p>The articles above use padding inside their borders and gaps between the boxes.</p>
+
+      <h3>Example Table</h3>
+      <table>
+        <caption>How HTML and CSS work together</caption>
+        <thead>
+          <tr><th scope="col">Element</th><th scope="col">Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML heading</td><td>Labels a section</td></tr>
+          <tr><td>CSS color</td><td>Changes text or background color</td></tr>
+          <tr><td>CSS padding</td><td>Adds space inside a box</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Blockquote</h3>
+      <blockquote>
+        <p>A web page should be easy to read and navigate before adding extra effects.</p>
+      </blockquote>
+    </section>
+
+    <aside class="sidebar">
+      <div class="container">
+        <article class="widget">
+          <h2>What I Practiced</h2>
+          <p>Element, class, and ID selectors, along with fonts, colors, borders, and spacing.</p>
+        </article>
+        <article class="widget">
+          <h2>Course Resources</h2>
+          <p>These examples are based on the Web Technologies CSS lessons.</p>
+          <p><a href="https://thomaswallace.net/course/web-technologies/fall-2026-01/">Class schedule</a></p>
+        </article>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="colophon">
+    <p>Kyler Simmons | IFSC 11003 | Fall 2026</p>
+    <p><a href="../index.html#assignments">Back to course homepage</a></p>
+  </footer>
+</body>
+</html>
