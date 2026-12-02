@@ -206,6 +206,25 @@ thead {
 .mission-photo figcaption {
   font-size: 14px;
 }
+.faq-actions {
+  margin: 12px 0;
+}
+.faq-actions button {
+  background-color: #824e43;
+  border: 1px solid #6a382e;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  margin: 0 10px 8px 0;
+  padding: 8px 12px;
+}
+.faq-actions button:hover {
+  background-color: #6a382e;
+}
+.faq-actions button:focus-visible {
+  outline: 3px solid #a95f26;
+  outline-offset: 3px;
+}
 .faq {
   max-width: 800px;
 }
