@@ -274,6 +274,51 @@ text-shadow:1px 1px #000000;
 
 
 
+/* ----------- My CSS Customizations ------------ */
+/* I chose a softer page background and dark blue text for readability. */
+body {
+  background-color: #f3f7fa;
+  color: #243749;
+  line-height: 1.6;
+}
+
+/* Keep the starter's hexagon background, but use a darker blue. */
+header.primary {
+  background-color: #315f7c;
+}
+
+/* Add more room inside the navigation links. */
+header.primary nav ul li a {
+  padding: 9px 12px;
+  border: 1px solid #bed1df;
+  border-radius: 8px;
+}
+header.primary nav ul li a:hover {
+  background-color: #173b55;
+}
+
+/* Use the same blue for the page's section headings. */
+#content h2, #blog h2, #practice h2 {
+  color: #315f7c;
+}
+
+/* Give the blog cards some breathing room and a lighter shadow. */
+#blog article {
+  background-color: #ffffff;
+  border: 1px solid #d2dfe8;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  padding: 16px;
+  font-size: 0.86rem;
+}
+#blog article h3 {
+  font-size: 1.2rem;
+}
+
+#practice blockquote {
+  background-color: #315f7c;
+}
+
 /* ----------- Media Queries ------------ */
 @media screen and (max-width:500px){
 
